@@ -1,0 +1,10 @@
+{
+  "domain": "smart_remote",
+  "name": "Smart Remote",
+  "codeowners": [],
+  "config_flow": true,
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "requirements": ["aiocoap>=0.4.12"],
+  "version": "0.1.0"
+}

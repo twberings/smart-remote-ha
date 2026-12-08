@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a CoAP device on Thread",
+        "description": "Use the device's routable IPv6 address (e.g. its OMR address) or a .local hostname.",
+        "data": {
+          "name": "Name",
+          "host": "IPv6 address or hostname",
+          "port": "CoAP port",
+          "path": "Resource path"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No CoAP response. Check Thread routing and the address.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This device/resource is already configured"
+    }
+  }
+}
